@@ -123,7 +123,7 @@ export default function Portfolio() {
                 className="flex-shrink-0 inline-flex items-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-full transition-all hover:scale-105"
                 style={{ background: 'var(--color-dark)', color: '#fff' }}
               >
-                View Case Study
+                View Live
                 <ArrowUpRight size={14} />
               </a>
             </div>

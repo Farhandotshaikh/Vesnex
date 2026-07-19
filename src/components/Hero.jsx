@@ -31,9 +31,9 @@ function CountUp({ target, suffix, duration = 2000 }) {
 }
 
 const stats = [
-  { value: 250, suffix: '+', label: 'Projects Delivered', desc: 'Successfully completed projects and counting!' },
+  { value: 50, suffix: '+', label: 'Projects Delivered', desc: 'Successfully completed projects and counting!' },
   { value: 70, suffix: '%', label: 'Business Growth', desc: 'Avg. revenue growth in the first year.' },
-  { value: 500, suffix: '+', label: 'Happy Clients', desc: 'Satisfied clients who trust us daily.' },
+  { value: 50, suffix: '+', label: 'Happy Clients', desc: 'Satisfied clients who trust us daily.' },
 ]
 
 export default function Hero() {
@@ -77,7 +77,7 @@ export default function Hero() {
           className="text-5xl md:text-7xl lg:text-8xl font-light leading-[1.05] tracking-tight mb-8 max-w-4xl"
           style={{ fontFamily: 'var(--font-display)', color: 'var(--color-dark)' }}
         >
-          Big ideas, smart strategies, and endless creativity to supercharge{' '}
+          Big ideas, smart strategies and endless creativity to supercharge{' '}
           <span style={{ color: 'var(--color-primary)' }}>⚡ </span>
           your brand!
         </motion.h1>

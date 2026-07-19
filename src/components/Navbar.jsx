@@ -7,7 +7,7 @@ const navLinks = [
   { label: 'Projects', href: '#projects' },
   { label: 'Process', href: '#process' },
   { label: 'Reviews', href: '#reviews' },
-  { label: 'Pricing', href: '#pricing' },
+  // { label: 'Pricing', href: '#pricing' },
 ]
 
 export default function Navbar() {
